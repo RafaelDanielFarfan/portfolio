@@ -170,12 +170,12 @@ export const projects: Project[] = [
   {
     name: "Food Court Microservices",
     roles: ["fs"],
-    href: "https://gitlab.com/rafael-daniel-farfan/microservice-trazabilidad",
+    href: "https://gitlab.com/hexagonal-project/hexagonal",
     desc: {
-      en: "4 decoupled Java/Spring Boot microservices, Hexagonal Architecture and TDD. MySQL, MongoDB, RabbitMQ, Twilio.",
-      es: "4 microservicios desacoplados en Java/Spring Boot, Arquitectura Hexagonal y TDD. MySQL, MongoDB, RabbitMQ, Twilio.",
+      en: "Four decoupled Java 17 / Spring Boot microservices in Hexagonal Architecture: users with JWT authentication, restaurants and dishes, order traceability (MongoDB and RabbitMQ) and SMS notifications (Twilio). MySQL, Docker and OpenAPI docs.",
+      es: "Cuatro microservicios desacoplados en Java 17 y Spring Boot con Arquitectura Hexagonal: usuarios con autenticación JWT, restaurantes y platos, trazabilidad de pedidos (MongoDB y RabbitMQ) y notificaciones por SMS (Twilio). MySQL, Docker y documentación OpenAPI.",
     },
-    tags: "Java · Spring Boot · GitLab",
+    tags: "Java · Spring Boot · MySQL · MongoDB · RabbitMQ · GitLab",
   },
   {
     name: "Brothers Rent a Car",
