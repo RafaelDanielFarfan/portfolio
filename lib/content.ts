@@ -157,6 +157,16 @@ export const projects: Project[] = [
     tags: "Playwright · TypeScript · Pyodide · Web Workers · GitHub",
   },
   {
+    name: "AWS Order Pipeline (LocalStack)",
+    roles: ["fs"],
+    href: "https://github.com/RafaelDanielFarfan/aws-localstack-practice",
+    desc: {
+      en: "Practice project: serverless order pipeline with API Gateway, Lambda, SQS with dead-letter queue and S3, running locally on LocalStack. Idempotent writes, least-privilege IAM policy and end-to-end test script.",
+      es: "Proyecto de práctica: flujo de pedidos serverless con API Gateway, Lambda, SQS con cola de errores y S3, ejecutado en local con LocalStack. Escrituras idempotentes, política IAM de mínimo privilegio y script de prueba end to end.",
+    },
+    tags: "Python · AWS Lambda · SQS · S3 · API Gateway · LocalStack · GitHub",
+  },
+  {
     name: "Flight Booking Test Automation",
     roles: ["qa"],
     featured: ["qa"],
