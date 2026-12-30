@@ -140,11 +140,14 @@ export interface Project {
   roles: Role[];
   featured?: Role[];
   production?: boolean;
+  video?: { src: string; poster: string };
 }
 
 export const projects: Project[] = [
   {
     name: "JobApplicator",
+    production: true,
+    video: { src: "jobapplicator.mp4", poster: "jobapplicator.jpg" },
     roles: ["fs"],
     featured: ["fs"],
     live: "https://www.jobapplicator.online/",

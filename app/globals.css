@@ -254,3 +254,5 @@ section.hero+section{border-top:0}
   .switch button{font-size:.7rem}
 }
 .card.featured .pill{border-color:#fff}
+.card.featured .prod{background:#fff;color:#10162f;border-color:#fff}
+.promo{position:relative;z-index:2;display:block;width:100%;max-width:720px;aspect-ratio:16/9;margin:4px 0 16px;border:1px solid var(--edge);border-radius:2px;background:#0b0b0b}

@@ -235,6 +235,9 @@ export default function Portfolio() {
                     </a>
                   </h3>
                   <p>{p.desc[lang]}</p>
+                  {p.video && (
+                    <video className="promo" src={`${basePath}/${p.video.src}`} poster={`${basePath}/${p.video.poster}`} autoPlay muted loop playsInline controls preload="metadata" aria-label={p.name} />
+                  )}
                   <ul className="chips">{p.tags.split(" · ").map((c) => <li key={c}>{c}</li>)}</ul>
                   <div className="actions">
                     {p.live && <span className="visit">{t("liveDemo")} ↗</span>}
