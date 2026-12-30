@@ -64,6 +64,15 @@ export default function Portfolio() {
     } catch {}
   };
 
+  const toggleTheme = () => {
+    const root = document.documentElement;
+    const next = root.dataset.theme === "light" ? "dark" : "light";
+    root.dataset.theme = next;
+    try {
+      localStorage.setItem("theme", next);
+    } catch {}
+  };
+
   const t = (k: keyof typeof ui) => ui[k][lang];
   const rc = roleContent[role];
   const cv = `${basePath}/${rc.cv}`;
@@ -103,6 +112,15 @@ export default function Portfolio() {
           <a href="#contact" onClick={closeMenu}>{t("navContact")}</a>
         </nav>
         <div className="tools">
+          <button type="button" className="theme" onClick={toggleTheme} aria-label={lang === "en" ? "Switch theme" : "Cambiar tema"}>
+            <svg className="sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19" />
+            </svg>
+            <svg className="moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+          </button>
           <button className="lang" onClick={toggleLang} aria-label="Language">{lang === "en" ? "ES" : "EN"}</button>
           <a className="pill contact-pill" href="#contact">{t("navContact")}</a>
           <button

@@ -19,9 +19,15 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["og.png"] },
 };
 
+const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})()`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning className={`${inter.variable} ${oswald.variable}`}>
+      <head>
+        {/* Runs before first paint so a light-theme visitor never sees a dark flash. */}
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );
