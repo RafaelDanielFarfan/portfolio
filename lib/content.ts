@@ -144,9 +144,20 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    name: "JobApplicator",
+    roles: ["fs"],
+    featured: ["fs"],
+    live: "https://www.jobapplicator.online/",
+    desc: {
+      en: "My own product, built end to end: it tailors an ATS-friendly resume to each job offer with AI, shows what changed against your base resume and exports a clean PDF. Google sign-in, application tracking and subscription billing.",
+      es: "Producto propio, hecho de punta a punta: adapta con IA una hoja de vida compatible con ATS a cada oferta, muestra qué cambió frente a tu hoja base y exporta un PDF limpio. Login con Google, seguimiento de postulaciones y cobro por suscripción.",
+    },
+    tags: "Next.js · TypeScript · Supabase · PostgreSQL · LLM · Vercel",
+  },
+  {
     name: "Automation Lab",
     roles: ["qa","fs"],
-    featured: ["qa","fs"],
+    featured: ["qa"],
     href: "https://github.com/RafaelDanielFarfan/qe-automation-lab",
     live: "https://rafaeldanielfarfan.github.io/qe-automation-lab/",
     desc: {
