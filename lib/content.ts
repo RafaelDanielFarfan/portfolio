@@ -83,7 +83,6 @@ export const statList: Record<Role, { value: string; label: L10n }[]> = {
     { value: "30%", label: { en: "shorter release cycle", es: "ciclo de release más corto" } },
   ],
   fs: [
-    { value: "25%", label: { en: "less front-end time with reusable React components", es: "menos tiempo de front-end con componentes React reutilizables" } },
     { value: "4", label: { en: "decoupled Spring Boot microservices", es: "microservicios Spring Boot desacoplados" } },
     { value: "3", label: { en: "platforms from one Flutter codebase (Android, iOS, Web)", es: "plataformas desde un código Flutter (Android, iOS, Web)" } },
   ],
@@ -113,8 +112,8 @@ export const jobs: { when: L10n; title: string; bullets: L10n[] }[] = [
     title: "Full Stack Developer · Quality Vision Technologies",
     bullets: [
       {
-        en: "Reusable React component libraries: front-end time down 25% across 3 projects.",
-        es: "Librerías de componentes React reutilizables: 25% menos tiempo de front-end en 3 proyectos.",
+        en: "Reusable React component libraries across 3 projects.",
+        es: "Librerías de componentes React reutilizables en 3 proyectos.",
       },
       {
         en: "Cross-platform Flutter apps (Android, iOS, Web) optimized for low- and mid-end devices.",
