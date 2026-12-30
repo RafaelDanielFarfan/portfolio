@@ -17,8 +17,8 @@ export const ui = {
   ctaWork: { en: "See my work", es: "Ver mi trabajo" },
   ctaCv: { en: "Download CV", es: "Descargar CV" },
   aboutP: {
-    en: "Software engineer with 4 years across QA automation and full-stack development. I design API, UI and regression suites with Playwright, Selenium, Postman and JMeter in CI/CD, and I build web and mobile products with React, Flutter, Java/Spring Boot and NestJS. Coming from 9 years as a Civil Engineer, I bring structured problem solving to software delivery. SMPC-certified Scrum practitioner.",
-    es: "Ingeniero de software con 4 años entre automatización QA y desarrollo full-stack. Diseño suites de API, UI y regresión con Playwright, Selenium, Postman y JMeter en CI/CD, y construyo productos web y móviles con React, Flutter, Java/Spring Boot y NestJS. Vengo de 9 años como Ingeniero Civil, y aplico resolución estructurada de problemas al desarrollo de software. Scrum certificado (SMPC).",
+    en: "Software developer with 4 years across QA automation and full-stack development. I design API, UI and regression suites with Playwright, Selenium, Postman and JMeter in CI/CD, and I build web and mobile products with React, Flutter, Java/Spring Boot and NestJS. Coming from 9 years as a Civil Engineer, I bring structured problem solving to software delivery. SMPC-certified Scrum practitioner.",
+    es: "Desarrollador de software con 4 años entre automatización QA y desarrollo full-stack. Diseño suites de API, UI y regresión con Playwright, Selenium, Postman y JMeter en CI/CD, y construyo productos web y móviles con React, Flutter, Java/Spring Boot y NestJS. Vengo de 9 años como Ingeniero Civil, y aplico resolución estructurada de problemas al desarrollo de software. Scrum certificado (SMPC).",
   },
   aboutH: { en: "About", es: "Sobre mí" },
   expH: { en: "Experience", es: "Experiencia" },
