@@ -83,7 +83,7 @@ export const statList: Record<Role, { value: string; label: L10n }[]> = {
     { value: "30%", label: { en: "shorter release cycle", es: "ciclo de release más corto" } },
   ],
   fs: [
-    { value: "4", label: { en: "decoupled Spring Boot microservices", es: "microservicios Spring Boot desacoplados" } },
+    { value: "4", label: { en: "years building web, mobile and backend software", es: "años construyendo software web, móvil y backend" } },
     { value: "3", label: { en: "platforms from one Flutter codebase (Android, iOS, Web)", es: "plataformas desde un código Flutter (Android, iOS, Web)" } },
   ],
 };
