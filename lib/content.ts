@@ -157,6 +157,16 @@ export const projects: Project[] = [
     tags: "Playwright · TypeScript · Pyodide · Web Workers · GitHub",
   },
   {
+    name: "Implicit Volumes API",
+    roles: ["fs"],
+    href: "https://github.com/RafaelDanielFarfan/prueba_python_back",
+    desc: {
+      en: "Technical test: REST API with FastAPI and PostgreSQL where users save implicit functions and get the volume of the 3D shape. JWT authentication, safe expression parser, result cache, web panel with 3D view and pytest suite in CI.",
+      es: "Prueba técnica: API REST con FastAPI y PostgreSQL donde los usuarios guardan funciones implícitas y obtienen el volumen de la forma 3D. Autenticación JWT, parser seguro de expresiones, caché de resultados, panel web con vista 3D y pruebas con pytest en CI.",
+    },
+    tags: "Python · FastAPI · PostgreSQL · SQLAlchemy · NumPy · Docker · pytest · GitHub",
+  },
+  {
     name: "AWS Order Pipeline (LocalStack)",
     roles: ["fs"],
     href: "https://github.com/RafaelDanielFarfan/aws-localstack-practice",
@@ -232,7 +242,7 @@ export const projects: Project[] = [
 export const skills: { title: L10n; items: string; focus: Role }[] = [
   { title: { en: "Testing & QA", es: "Pruebas y QA" }, items: "Playwright · Selenium · Postman · JMeter · JUnit · pytest · BDD/Cucumber", focus: "qa" },
   { title: { en: "Languages", es: "Lenguajes" }, items: "Java · Python · JavaScript · TypeScript · Dart · SQL", focus: "qa" },
-  { title: { en: "Backend", es: "Backend" }, items: "Spring Boot · Node.js · NestJS · Django · Odoo · Microservices", focus: "fs" },
+  { title: { en: "Backend", es: "Backend" }, items: "Spring Boot · Node.js · NestJS · FastAPI · Django · Odoo · Microservices", focus: "fs" },
   { title: { en: "Frontend & Mobile", es: "Frontend y Móvil" }, items: "React · Angular · Flutter · HTML5 · CSS3", focus: "fs" },
   { title: { en: "DevOps & Cloud", es: "DevOps y Nube" }, items: "GitHub Actions · Jenkins · Docker · AWS · GitLab", focus: "qa" },
   { title: { en: "AI-assisted", es: "Asistido por IA" }, items: "Claude Code · Playwright MCP · LLM coding assistants", focus: "qa" },
