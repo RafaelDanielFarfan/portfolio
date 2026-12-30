@@ -145,7 +145,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "QA Automation Lab",
+    name: "Automation Lab",
     roles: ["qa","fs"],
     featured: ["qa","fs"],
     href: "https://github.com/RafaelDanielFarfan/qe-automation-lab",
