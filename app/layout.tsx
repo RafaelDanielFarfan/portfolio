@@ -5,12 +5,12 @@ import "./globals.css";
 const sans = DM_Sans({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Rafael Daniel Farfán — SDET / QE Automation · Full Stack Developer",
-  description: "SDET / QE Automation Engineer and Full Stack Developer. Playwright, Selenium, Java, Python, React.",
+  title: "Rafael Daniel Farfán — Full Stack Developer · QA Automation Engineer",
+  description: "Full Stack Developer and QA Automation Engineer. Playwright, Selenium, Java, Python, React.",
   metadataBase: new URL("https://rafaeldanielfarfan.github.io/portfolio/"),
   openGraph: {
-    title: "Rafael Daniel Farfán — SDET / QE Automation · Full Stack Developer",
-    description: "QE Automation Engineer and Full Stack developer. Playwright, Selenium, Java, Spring Boot, React.",
+    title: "Rafael Daniel Farfán — Full Stack Developer · QA Automation Engineer",
+    description: "Full Stack Developer and QA Automation Engineer. Playwright, Selenium, Java, Spring Boot, React.",
     url: "https://rafaeldanielfarfan.github.io/portfolio/",
     type: "website",
     images: [{ url: "og.png", width: 1200, height: 630 }],
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["og.png"] },
 };
 
-const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})()`;
+const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="dark")t="light";document.documentElement.dataset.theme=t})()`;
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
